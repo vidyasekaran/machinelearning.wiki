@@ -84,3 +84,7 @@ Press ESC  in Juypter, if it shows BLUE then you are in command mode.
 In command mode Press 'h' which shows keyboard shortcuts - 
 
 .tab   - pressing  . and tab shows up all the functions present 
+
+shift - tab - shows you the method and its parameter. 
+
+CTRL /   -  Comments the line.
