@@ -77,4 +77,8 @@ import pandas as pd
 df = pd.read_csv('vgsales.csv')
 df.values
 
+### Juypter Shortcuts
 
+Press ESC  in Juypter, if it shows BLUE then you are in command mode.
+
+In command mode Press 'h' which shows keyboard shortcuts - 
