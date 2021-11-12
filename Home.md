@@ -142,16 +142,16 @@ import pandas as pd
 from sklearn.tree import DecisionTreeClassifier
 import joblib
 
-# music_data = pd.read_csv('music.csv')
+#music_data = pd.read_csv('music.csv')
 
-# X = music_data.drop(columns=['genre'])
-# y = music_data['genre']
+#X = music_data.drop(columns=['genre'])
+#y = music_data['genre']
 
-# model = DecisionTreeClassifier()
-# model.fit(X,y)
+#model = DecisionTreeClassifier()
+#model.fit(X,y)
 
 #To Perisist
-# joblib.dump(model, 'music-recommender.job')
+#joblib.dump(model, 'music-recommender.job')
 
 #Load persisted model
 
