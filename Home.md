@@ -154,6 +154,9 @@ import joblib
 # joblib.dump(model, 'music-recommender.job')
 
 #Load persisted model
+
 model=joblib.load('music-recommender.job')
+
 predictions = model.predict([[21,1]])
+
 predictions
