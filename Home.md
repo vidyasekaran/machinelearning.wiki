@@ -88,3 +88,49 @@ In command mode Press 'h' which shows keyboard shortcuts -
 shift - tab - shows you the method and its parameter. 
 
 CTRL /   -  Comments the line.
+
+DELTE CELL - ESC and go to command mode and press  dd.
+
+# Build a model for music recommendation
+
+import pandas as pd
+from sklearn.tree import DecisionTreeClassifier
+
+music_data = pd.read_csv('music.csv')
+X=music_data.drop(columns=['genre'])
+y=music_data['genre']
+
+model = DecisionTreeClassifier()
+model.fit(X,y)
+
+predictions=model.predict([[21,1],[22,0]])
+
+predictions
+
+
+# Instead of providing sample data like above we are going to provide a training and a testing data set
+from sklearn.tree import DecisionTreeClassifier
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import accuracy_score
+
+import pandas as pd
+from sklearn.tree import DecisionTreeClassifier
+
+music_data = pd.read_csv('music.csv')
+X=music_data.drop(columns=['genre'])
+y=music_data['genre']
+X_train, X_test, y_train, y_test = train_test_split(X,y,test_size=0.2)
+
+# X_train, X_test --  Input data for training and testing
+# y_train, y_test  --  Output data for training and testing
+
+
+model = DecisionTreeClassifier()
+model.fit(X_train, y_train)  # Pass only training dataset
+
+predictions=model.predict(X_test) # Passing input values for testing
+
+score=accuracy_score(y_test, predictions) # ouput testing data and actual predictions made by our algorithm Accuracy score 1 == 100% 
+score
+
+Start from **39:49**
