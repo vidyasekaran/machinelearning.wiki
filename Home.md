@@ -133,4 +133,27 @@ predictions=model.predict(X_test) # Passing input values for testing
 score=accuracy_score(y_test, predictions) # ouput testing data and actual predictions made by our algorithm Accuracy score 1 == 100% 
 score
 
-Start from **39:49**
+### Persit and load model
+
+Training the model each time is very time consuming so we train a model and persist it in a file and next time
+we can straight away build a model out of the persisted file instead of retraining it.
+
+import pandas as pd
+from sklearn.tree import DecisionTreeClassifier
+import joblib
+
+# music_data = pd.read_csv('music.csv')
+
+# X = music_data.drop(columns=['genre'])
+# y = music_data['genre']
+
+# model = DecisionTreeClassifier()
+# model.fit(X,y)
+
+#To Perisist
+#joblib.dump(model, 'music-recommender.job')
+
+#Load persisted model
+model=joblib.load('music-recommender.job')
+predictions = model.predict([[21,1]])
+predictions
