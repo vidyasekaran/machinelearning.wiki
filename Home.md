@@ -39,8 +39,42 @@ Matplotlib - 2D plotting library used to create graphs and plots.
 Scikit learn - provides algorithms for machine learning like decision trees, neural networks and so on. 
 
 
+### Starting Jupyter
 
-Scikit learn - 
+From Windows Start -> Select **Juypter Notebook** - this opens juypter notebook - select Desktop and Python and start coding
+- In Juypter notebook change  untitled to program name.
 
+### Importing DataSet into Juypter
+
+Download the dataset from www.kaggle.com - login using google account  - search for 'video game sales' and press download from below url.
+
+https://www.kaggle.com/gregorut/videogamesales
+
+Drag the vgsales.csv from the zip file into Desktop folder 
+
+Now in Jupyter notebook type the below to import the vgsales.csv and  display it in the screen 
+
+import pandas as pd
+df = pd.read_csv('vgsales.csv')
+df
+
+### To see the number of records and columns in vgsales.csv 
+
+import pandas as pd
+df = pd.read_csv('vgsales.csv')
+df.shape
+
+### Describe shows us count of values in each column,mean, average etc. null column we may need to remove or put some value depending on algorithm.
+
+import pandas as pd
+df = pd.read_csv('vgsales.csv')
+df.describe()
+
+
+### values to see the data in array format
+
+import pandas as pd
+df = pd.read_csv('vgsales.csv')
+df.values
 
 
