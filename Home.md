@@ -82,3 +82,5 @@ df.values
 Press ESC  in Juypter, if it shows BLUE then you are in command mode.
 
 In command mode Press 'h' which shows keyboard shortcuts - 
+
+.tab   - pressing  . and tab shows up all the functions present 
