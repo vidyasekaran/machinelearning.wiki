@@ -142,12 +142,19 @@ import pandas as pd
 from sklearn.tree import DecisionTreeClassifier
 import joblib
 
+#Import dataset
 #music_data = pd.read_csv('music.csv')
 
+#Create input set
 #X = music_data.drop(columns=['genre'])
+
+#Create output set
 #y = music_data['genre']
 
+#Create a model
 #model = DecisionTreeClassifier()
+
+#Train it
 #model.fit(X,y)
 
 #To Perisist
@@ -159,4 +166,10 @@ model=joblib.load('music-recommender.job')
 
 predictions = model.predict([[21,1]])
 
-predictions
+#class_names = label present in output
+tree.export_graphviz(model, out_file='music-recommender.dot',feature_names=['age','gender'],
+                                                         class_names=sorted(y.unique()),
+                                                         label='all', rounded=True,filled=True)
+
+
+#Open the file in VSCODE - Load the Extension -> Graphviz (dot) language support for Visual Studio Code 
