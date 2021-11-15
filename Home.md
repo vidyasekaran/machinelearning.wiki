@@ -173,3 +173,41 @@ tree.export_graphviz(model, out_file='music-recommender.dot',feature_names=['age
 
 
 #Open the file in VSCODE - Load the Extension -> Graphviz (dot) language support for Visual Studio Code 
+
+---------
+
+Hi Maheshwaran,
+
+As discussed Vidyasekaran’s laptop serial number is not populating in SX to raise surrender request. 
+
+As suggested, he is visiting office to submit his Laptop. Please help and close the request in system.
+
+Regards
+Sonia Singh
++91-9811709987
+
+Learn More: https://www.hcltech.com/digital-analytics-services
+
+ 
+
+From: Vidyasekaran Duvarakan <vidyasekaran.duvar@hcl.com> 
+Sent: Friday, November 12, 2021 12:10 PM
+To: Kamalraj Krishnamoorthy <kamalraj.krish@hcl.com>; Maheshwaran S [External] <maheshwaran.s@hcl.com>
+Cc: Sonia Singh <sonia_s@hcl.com>; Vivek Jain, HCLT Noida, EMEA <Vivek_J@hcl.com>
+Subject: unable to raise a request for laptop surrender
+
+Classification: Internal
+
+Hi Kamal/Maheshwaran,
+
+am unable to raise a request to surrender my laptop as the laptop serial number is not auto populating. 
+
+I checked Asset management and see different serial number showing up – Serial number present in my laptop is : 5CG132O1QC
+
+Shared both the screen shots below. 
+
+Please help fix this so that I can go ahead raise request for laptop surrender.
+
+Thanks and Regards,
+Vidyasekaran.D
+9597329635
