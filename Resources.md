@@ -7,3 +7,10 @@ https://developers.google.com/machine-learning/crash-course/ml-intro
 
 3. Ccourseera Andrew ng 
 
+4. Gradient dessent 
+
+    https://youtu.be/Gbz8RljxIHo
+
+5. Slope of line in graph
+
+https://youtu.be/R948Tsyq4vA
