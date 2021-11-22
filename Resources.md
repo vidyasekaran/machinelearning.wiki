@@ -14,3 +14,7 @@ https://developers.google.com/machine-learning/crash-course/ml-intro
 5. Slope of line in graph
 
 https://youtu.be/R948Tsyq4vA
+
+6.loss function
+
+https://youtu.be/-qT8fJTP3Ks
