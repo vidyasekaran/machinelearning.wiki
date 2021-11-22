@@ -18,3 +18,8 @@ https://youtu.be/R948Tsyq4vA
 6.loss function
 
 https://youtu.be/-qT8fJTP3Ks
+
+
+Learn Ml suggestion
+
+https://youtu.be/HZyXIBjPHgA
