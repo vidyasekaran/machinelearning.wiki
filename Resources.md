@@ -23,3 +23,9 @@ https://youtu.be/-qT8fJTP3Ks
 Learn Ml suggestion
 
 https://youtu.be/HZyXIBjPHgA
+
+Check resources shared in this 
+
+https://youtu.be/NlTHF5MjgfE
+https://github.com/danistefanovic/build-your-own-x
+https://github.com/practical-tutorials/project-based-learning
